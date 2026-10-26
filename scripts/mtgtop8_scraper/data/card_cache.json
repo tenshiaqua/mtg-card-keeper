@@ -49033,5 +49033,364 @@
     "set": "clb",
     "set_name": "Commander Legends: Battle for Baldur's Gate",
     "is_basic_land": false
+  },
+  "Aerid Konstrari": {
+    "name": "Aerid Konstrari",
+    "rarity": "mythic",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Legendary Creature — Elder Sphinx",
+    "type_category": "Creature",
+    "cmc": 4.0,
+    "mana_cost": "{1}{R}{G}{G}",
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "is_basic_land": false
+  },
+  "Rewrite Regrets": {
+    "name": "Rewrite Regrets",
+    "rarity": "uncommon",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 4.0,
+    "mana_cost": "{3}{B}",
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "is_basic_land": false
+  },
+  "Scavenger Regent // Exude Toxin": {
+    "name": "Scavenger Regent // Exude Toxin",
+    "rarity": "rare",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Creature — Dragon // Sorcery — Omen",
+    "type_category": "Creature",
+    "cmc": 4.0,
+    "mana_cost": "{3}{B} // {X}{B}{B}",
+    "set": "tdm",
+    "set_name": "Tarkir: Dragonstorm",
+    "is_basic_land": false
+  },
+  "Scorching Dragonfire": {
+    "name": "Scorching Dragonfire",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{R}",
+    "set": "fdn",
+    "set_name": "Foundations",
+    "is_basic_land": false
+  },
+  "Singularity Rupture": {
+    "name": "Singularity Rupture",
+    "rarity": "rare",
+    "colors": [
+      "B",
+      "U"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 6.0,
+    "mana_cost": "{3}{U}{B}{B}",
+    "set": "eoe",
+    "set_name": "Edge of Eternities",
+    "is_basic_land": false
+  },
+  "Susur Secundi, Void Altar": {
+    "name": "Susur Secundi, Void Altar",
+    "rarity": "mythic",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land — Planet",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "eoe",
+    "set_name": "Edge of Eternities",
+    "is_basic_land": false
+  },
+  "Treasure Map // Treasure Cove": {
+    "name": "Treasure Map // Treasure Cove",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact // Land",
+    "type_category": "Artifact",
+    "cmc": 2.0,
+    "mana_cost": "",
+    "set": "lci",
+    "set_name": "The Lost Caverns of Ixalan",
+    "is_basic_land": false
+  },
+  "Arid Archway": {
+    "name": "Arid Archway",
+    "rarity": "uncommon",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land — Desert",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "otj",
+    "set_name": "Outlaws of Thunder Junction",
+    "is_basic_land": false
+  },
+  "Baral, Chief of Compliance": {
+    "name": "Baral, Chief of Compliance",
+    "rarity": "rare",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Legendary Creature — Human Wizard",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "aer",
+    "set_name": "Aether Revolt",
+    "is_basic_land": false
+  },
+  "Castle Garenbrig": {
+    "name": "Castle Garenbrig",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "eld",
+    "set_name": "Throne of Eldraine",
+    "is_basic_land": false
+  },
+  "Creeping Tar Pit": {
+    "name": "Creeping Tar Pit",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "clb",
+    "set_name": "Commander Legends: Battle for Baldur's Gate",
+    "is_basic_land": false
+  },
+  "Divining Duelist": {
+    "name": "Divining Duelist",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Creature — Merfolk Wizard",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{U}",
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "is_basic_land": false
+  },
+  "Gifts Ungiven": {
+    "name": "Gifts Ungiven",
+    "rarity": "rare",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 4.0,
+    "mana_cost": "{3}{U}",
+    "set": "2x2",
+    "set_name": "Double Masters 2022",
+    "is_basic_land": false
+  },
+  "Hall of the Bandit Lord": {
+    "name": "Hall of the Bandit Lord",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Legendary Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "chk",
+    "set_name": "Champions of Kamigawa",
+    "is_basic_land": false
+  },
+  "Hex Parasite": {
+    "name": "Hex Parasite",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact Creature — Phyrexian Insect",
+    "type_category": "Creature",
+    "cmc": 1.0,
+    "mana_cost": "{1}",
+    "set": "nph",
+    "set_name": "New Phyrexia",
+    "is_basic_land": false
+  },
+  "Matter Reshaper": {
+    "name": "Matter Reshaper",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Creature — Eldrazi",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{C}",
+    "set": "cmm",
+    "set_name": "Commander Masters",
+    "is_basic_land": false
+  },
+  "Remand": {
+    "name": "Remand",
+    "rarity": "uncommon",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "rvr",
+    "set_name": "Ravnica Remastered",
+    "is_basic_land": false
+  },
+  "Sweltering Suns": {
+    "name": "Sweltering Suns",
+    "rarity": "rare",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 3.0,
+    "mana_cost": "{1}{R}{R}",
+    "set": "akh",
+    "set_name": "Amonkhet",
+    "is_basic_land": false
+  },
+  "Treetop Village": {
+    "name": "Treetop Village",
+    "rarity": "uncommon",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "ddu",
+    "set_name": "Duel Decks: Elves vs. Inventors",
+    "is_basic_land": false
+  },
+  "Voidmage Prodigy": {
+    "name": "Voidmage Prodigy",
+    "rarity": "special",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Creature — Human Wizard",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{U}{U}",
+    "set": "tsb",
+    "set_name": "Time Spiral Timeshifted",
+    "is_basic_land": false
+  },
+  "Barbed Batterfist": {
+    "name": "Barbed Batterfist",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Artifact — Equipment",
+    "type_category": "Artifact",
+    "cmc": 2.0,
+    "mana_cost": "{1}{R}",
+    "set": "one",
+    "set_name": "Phyrexia: All Will Be One",
+    "is_basic_land": false
+  },
+  "Goblin Wizardry": {
+    "name": "Goblin Wizardry",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 4.0,
+    "mana_cost": "{3}{R}",
+    "set": "clu",
+    "set_name": "Ravnica: Clue Edition",
+    "is_basic_land": false
+  },
+  "Kor Sanctifiers": {
+    "name": "Kor Sanctifiers",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Kor Cleric",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{W}",
+    "set": "c15",
+    "set_name": "Commander 2015",
+    "is_basic_land": false
+  },
+  "Sea's Claim": {
+    "name": "Sea's Claim",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Enchantment — Aura",
+    "type_category": "Enchantment",
+    "cmc": 1.0,
+    "mana_cost": "{U}",
+    "set": "9ed",
+    "set_name": "Ninth Edition",
+    "is_basic_land": false
+  },
+  "Soulshriek": {
+    "name": "Soulshriek",
+    "rarity": "common",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{B}",
+    "set": "mir",
+    "set_name": "Mirage",
+    "is_basic_land": false
   }
 }
