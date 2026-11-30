@@ -53425,5 +53425,925 @@
     "set": "one",
     "set_name": "Phyrexia: All Will Be One",
     "is_basic_land": false
+  },
+  "Azula, Cunning Usurper": {
+    "name": "Azula, Cunning Usurper",
+    "rarity": "rare",
+    "colors": [
+      "B",
+      "U"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Legendary Creature — Human Noble Rogue",
+    "type_category": "Creature",
+    "cmc": 5.0,
+    "mana_cost": "{2}{U}{B}{B}",
+    "set": "tla",
+    "set_name": "Avatar: The Last Airbender",
+    "is_basic_land": false
+  },
+  "Chart a Course": {
+    "name": "Chart a Course",
+    "rarity": "uncommon",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "fdn",
+    "set_name": "Foundations",
+    "is_basic_land": false
+  },
+  "Dr. Leonard \"Bones\" McCoy": {
+    "name": "Dr. Leonard \"Bones\" McCoy",
+    "rarity": "rare",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Legendary Creature — Human Doctor",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{1}{G}{G}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Duty Beyond Death": {
+    "name": "Duty Beyond Death",
+    "rarity": "uncommon",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{W}",
+    "set": "tdm",
+    "set_name": "Tarkir: Dragonstorm",
+    "is_basic_land": false
+  },
+  "Ghalta, Primal Hunger": {
+    "name": "Ghalta, Primal Hunger",
+    "rarity": "rare",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Legendary Creature — Elder Dinosaur",
+    "type_category": "Creature",
+    "cmc": 12.0,
+    "mana_cost": "{10}{G}{G}",
+    "set": "fdn",
+    "set_name": "Foundations",
+    "is_basic_land": false
+  },
+  "Jace, Reality Sculptor": {
+    "name": "Jace, Reality Sculptor",
+    "rarity": "rare",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Legendary Planeswalker — Jace",
+    "type_category": "Planeswalker",
+    "cmc": 5.0,
+    "mana_cost": "{3}{U}{U}",
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "is_basic_land": false
+  },
+  "Jidoor, Aristocratic Capital // Overture": {
+    "name": "Jidoor, Aristocratic Capital // Overture",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land — Town // Sorcery — Adventure",
+    "type_category": "Sorcery",
+    "cmc": 0.0,
+    "mana_cost": "{4}{U}{U}",
+    "set": "fin",
+    "set_name": "Final Fantasy",
+    "is_basic_land": false
+  },
+  "Kitsune's Technique": {
+    "name": "Kitsune's Technique",
+    "rarity": "rare",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 6.0,
+    "mana_cost": "{4}{U}{U}",
+    "set": "tmt",
+    "set_name": "Teenage Mutant Ninja Turtles",
+    "is_basic_land": false
+  },
+  "Medic's Kitesail": {
+    "name": "Medic's Kitesail",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact — Equipment",
+    "type_category": "Artifact",
+    "cmc": 2.0,
+    "mana_cost": "{2}",
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "is_basic_land": false
+  },
+  "Quark's Bar": {
+    "name": "Quark's Bar",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Refute": {
+    "name": "Refute",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 3.0,
+    "mana_cost": "{1}{U}{U}",
+    "set": "trc",
+    "set_name": "Star Trek Commander",
+    "is_basic_land": false
+  },
+  "Samut, Tyrant of Naktamun": {
+    "name": "Samut, Tyrant of Naktamun",
+    "rarity": "rare",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Legendary Creature — Human Wizard",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "is_basic_land": false
+  },
+  "Scarlet Spider, Ben Reilly": {
+    "name": "Scarlet Spider, Ben Reilly",
+    "rarity": "rare",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Legendary Creature — Spider Human Hero",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{1}{R}{G}",
+    "set": "spm",
+    "set_name": "Marvel's Spider-Man",
+    "is_basic_land": false
+  },
+  "Spinner of Souls": {
+    "name": "Spinner of Souls",
+    "rarity": "rare",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Spider Spirit",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{G}",
+    "set": "fdn",
+    "set_name": "Foundations",
+    "is_basic_land": false
+  },
+  "Starfleet Security": {
+    "name": "Starfleet Security",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Creature — Human Officer",
+    "type_category": "Creature",
+    "cmc": 1.0,
+    "mana_cost": "{R}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Summon: Bahamut": {
+    "name": "Summon: Bahamut",
+    "rarity": "mythic",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Enchantment Creature — Saga Dragon",
+    "type_category": "Creature",
+    "cmc": 9.0,
+    "mana_cost": "{9}",
+    "set": "fin",
+    "set_name": "Final Fantasy",
+    "is_basic_land": false
+  },
+  "Summoner's Grimoire": {
+    "name": "Summoner's Grimoire",
+    "rarity": "rare",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Artifact — Book Equipment",
+    "type_category": "Artifact",
+    "cmc": 4.0,
+    "mana_cost": "{3}{G}",
+    "set": "fin",
+    "set_name": "Final Fantasy",
+    "is_basic_land": false
+  },
+  "Syr Ginger, the Meal Ender": {
+    "name": "Syr Ginger, the Meal Ender",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Legendary Artifact Creature — Food Knight",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{2}",
+    "set": "woe",
+    "set_name": "Wilds of Eldraine",
+    "is_basic_land": false
+  },
+  "Test of Priorities": {
+    "name": "Test of Priorities",
+    "rarity": "uncommon",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "The Duras Sisters": {
+    "name": "The Duras Sisters",
+    "rarity": "uncommon",
+    "colors": [
+      "B",
+      "R"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Legendary Creature — Klingon Warrior",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{B/R}{B/R}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "The Skullspore Nexus": {
+    "name": "The Skullspore Nexus",
+    "rarity": "mythic",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Legendary Artifact",
+    "type_category": "Artifact",
+    "cmc": 8.0,
+    "mana_cost": "{6}{G}{G}",
+    "set": "lci",
+    "set_name": "The Lost Caverns of Ixalan",
+    "is_basic_land": false
+  },
+  "Tiger-Dillo": {
+    "name": "Tiger-Dillo",
+    "rarity": "uncommon",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Creature — Cat Armadillo",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{R}",
+    "set": "tla",
+    "set_name": "Avatar: The Last Airbender",
+    "is_basic_land": false
+  },
+  "Weftstalker Ardent": {
+    "name": "Weftstalker Ardent",
+    "rarity": "uncommon",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Creature — Drix Artificer",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{R}",
+    "set": "eoe",
+    "set_name": "Edge of Eternities",
+    "is_basic_land": false
+  },
+  "Yuna, Hope of Spira": {
+    "name": "Yuna, Hope of Spira",
+    "rarity": "mythic",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Legendary Creature — Human Cleric",
+    "type_category": "Creature",
+    "cmc": 5.0,
+    "mana_cost": "{3}{G}{W}",
+    "set": "fin",
+    "set_name": "Final Fantasy",
+    "is_basic_land": false
+  },
+  "Adarkar Wastes": {
+    "name": "Adarkar Wastes",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "eoc",
+    "set_name": "Edge of Eternities Commander",
+    "is_basic_land": false
+  },
+  "Ancestral Statue": {
+    "name": "Ancestral Statue",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact Creature — Golem",
+    "type_category": "Creature",
+    "cmc": 4.0,
+    "mana_cost": "{4}",
+    "set": "jmp",
+    "set_name": "Jumpstart",
+    "is_basic_land": false
+  },
+  "Cyclonic Rift": {
+    "name": "Cyclonic Rift",
+    "rarity": "mythic",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "rvr",
+    "set_name": "Ravnica Remastered",
+    "is_basic_land": false
+  },
+  "Depths of Desire": {
+    "name": "Depths of Desire",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 3.0,
+    "mana_cost": "{2}{U}",
+    "set": "xln",
+    "set_name": "Ixalan",
+    "is_basic_land": false
+  },
+  "Dragon's Claw": {
+    "name": "Dragon's Claw",
+    "rarity": "uncommon",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact",
+    "type_category": "Artifact",
+    "cmc": 2.0,
+    "mana_cost": "{2}",
+    "set": "m12",
+    "set_name": "Magic 2012",
+    "is_basic_land": false
+  },
+  "Hero of Bladehold": {
+    "name": "Hero of Bladehold",
+    "rarity": "mythic",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Human Knight",
+    "type_category": "Creature",
+    "cmc": 4.0,
+    "mana_cost": "{2}{W}{W}",
+    "set": "tdc",
+    "set_name": "Tarkir: Dragonstorm Commander",
+    "is_basic_land": false
+  },
+  "Specimen Freighter": {
+    "name": "Specimen Freighter",
+    "rarity": "uncommon",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Artifact — Spacecraft",
+    "type_category": "Artifact",
+    "cmc": 6.0,
+    "mana_cost": "{5}{U}",
+    "set": "eoe",
+    "set_name": "Edge of Eternities",
+    "is_basic_land": false
+  },
+  "The Holodeck": {
+    "name": "The Holodeck",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Legendary Artifact",
+    "type_category": "Artifact",
+    "cmc": 7.0,
+    "mana_cost": "{7}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Whispers of Emrakul": {
+    "name": "Whispers of Emrakul",
+    "rarity": "uncommon",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 2.0,
+    "mana_cost": "{1}{B}",
+    "set": "emn",
+    "set_name": "Eldritch Moon",
+    "is_basic_land": false
+  },
+  "Winter Moon": {
+    "name": "Winter Moon",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact",
+    "type_category": "Artifact",
+    "cmc": 2.0,
+    "mana_cost": "{2}",
+    "set": "mh3",
+    "set_name": "Modern Horizons 3",
+    "is_basic_land": false
+  },
+  "Airship Engine Room": {
+    "name": "Airship Engine Room",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "tla",
+    "set_name": "Avatar: The Last Airbender",
+    "is_basic_land": false
+  },
+  "Aviary Mechanic": {
+    "name": "Aviary Mechanic",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Dwarf Artificer",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{W}",
+    "set": "kld",
+    "set_name": "Kaladesh",
+    "is_basic_land": false
+  },
+  "Awe Strike": {
+    "name": "Awe Strike",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{W}",
+    "set": "mrd",
+    "set_name": "Mirrodin",
+    "is_basic_land": false
+  },
+  "Brave the Wilds": {
+    "name": "Brave the Wilds",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 1.0,
+    "mana_cost": "{G}",
+    "set": "woe",
+    "set_name": "Wilds of Eldraine",
+    "is_basic_land": false
+  },
+  "Caustic Caterpillar": {
+    "name": "Caustic Caterpillar",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Insect",
+    "type_category": "Creature",
+    "cmc": 1.0,
+    "mana_cost": "{G}",
+    "set": "ori",
+    "set_name": "Magic Origins",
+    "is_basic_land": false
+  },
+  "Congregate": {
+    "name": "Congregate",
+    "rarity": "uncommon",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 4.0,
+    "mana_cost": "{3}{W}",
+    "set": "plst",
+    "set_name": "The List",
+    "is_basic_land": false
+  },
+  "Cram Session": {
+    "name": "Cram Session",
+    "rarity": "common",
+    "colors": [
+      "B",
+      "G"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 2.0,
+    "mana_cost": "{1}{B/G}",
+    "set": "stx",
+    "set_name": "Strixhaven: School of Mages",
+    "is_basic_land": false
+  },
+  "Enigma Eidolon": {
+    "name": "Enigma Eidolon",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Creature — Spirit",
+    "type_category": "Creature",
+    "cmc": 4.0,
+    "mana_cost": "{3}{U}",
+    "set": "dis",
+    "set_name": "Dissension",
+    "is_basic_land": false
+  },
+  "Flicker of Fate": {
+    "name": "Flicker of Fate",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{W}",
+    "set": "thb",
+    "set_name": "Theros Beyond Death",
+    "is_basic_land": false
+  },
+  "Forbidden Alchemy": {
+    "name": "Forbidden Alchemy",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 3.0,
+    "mana_cost": "{2}{U}",
+    "set": "tdc",
+    "set_name": "Tarkir: Dragonstorm Commander",
+    "is_basic_land": false
+  },
+  "Fuel for the Cause": {
+    "name": "Fuel for the Cause",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 4.0,
+    "mana_cost": "{2}{U}{U}",
+    "set": "mbs",
+    "set_name": "Mirrodin Besieged",
+    "is_basic_land": false
+  },
+  "Greenhouse Propagator": {
+    "name": "Greenhouse Propagator",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Cat Druid",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{G}",
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "is_basic_land": false
+  },
+  "Implement of Ferocity": {
+    "name": "Implement of Ferocity",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact",
+    "type_category": "Artifact",
+    "cmc": 1.0,
+    "mana_cost": "{1}",
+    "set": "aer",
+    "set_name": "Aether Revolt",
+    "is_basic_land": false
+  },
+  "K'un-Lun Warrior": {
+    "name": "K'un-Lun Warrior",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Creature — Human Warrior Hero",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{R}",
+    "set": "msh",
+    "set_name": "Marvel Super Heroes",
+    "is_basic_land": false
+  },
+  "Loathsome Chimera": {
+    "name": "Loathsome Chimera",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Chimera",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{G}",
+    "set": "thb",
+    "set_name": "Theros Beyond Death",
+    "is_basic_land": false
+  },
+  "Myr Servitor": {
+    "name": "Myr Servitor",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact Creature — Myr",
+    "type_category": "Creature",
+    "cmc": 1.0,
+    "mana_cost": "{1}",
+    "set": "uma",
+    "set_name": "Ultimate Masters",
+    "is_basic_land": false
+  },
+  "Pattern Buffer Preservation": {
+    "name": "Pattern Buffer Preservation",
+    "rarity": "common",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 2.0,
+    "mana_cost": "{1}{B}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Qasali Pridemage": {
+    "name": "Qasali Pridemage",
+    "rarity": "common",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Creature — Cat Wizard",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{G}{W}",
+    "set": "2x2",
+    "set_name": "Double Masters 2022",
+    "is_basic_land": false
+  },
+  "Riveteers Overlook": {
+    "name": "Riveteers Overlook",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "ecc",
+    "set_name": "Lorwyn Eclipsed Commander",
+    "is_basic_land": false
+  },
+  "Sacred Peaks": {
+    "name": "Sacred Peaks",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land — Mountain Plains",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "soc",
+    "set_name": "Secrets of Strixhaven Commander",
+    "is_basic_land": false
+  },
+  "Sam's Desperate Rescue": {
+    "name": "Sam's Desperate Rescue",
+    "rarity": "common",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 1.0,
+    "mana_cost": "{B}",
+    "set": "ltr",
+    "set_name": "The Lord of the Rings: Tales of Middle-earth",
+    "is_basic_land": false
+  },
+  "Shambling Shell": {
+    "name": "Shambling Shell",
+    "rarity": "common",
+    "colors": [
+      "B",
+      "G"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Creature — Plant Zombie",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{1}{B}{G}",
+    "set": "ddj",
+    "set_name": "Duel Decks: Izzet vs. Golgari",
+    "is_basic_land": false
+  },
+  "Tendrils of Despair": {
+    "name": "Tendrils of Despair",
+    "rarity": "common",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 1.0,
+    "mana_cost": "{B}",
+    "set": "wth",
+    "set_name": "Weatherlight",
+    "is_basic_land": false
+  },
+  "Think Twice": {
+    "name": "Think Twice",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "msc",
+    "set_name": "Marvel Super Heroes Commander",
+    "is_basic_land": false
+  },
+  "Tumbleweed Rising": {
+    "name": "Tumbleweed Rising",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 2.0,
+    "mana_cost": "{1}{G}",
+    "set": "otj",
+    "set_name": "Outlaws of Thunder Junction",
+    "is_basic_land": false
+  },
+  "Virulent Wound": {
+    "name": "Virulent Wound",
+    "rarity": "common",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{B}",
+    "set": "mbs",
+    "set_name": "Mirrodin Besieged",
+    "is_basic_land": false
+  },
+  "Whisper of the Dross": {
+    "name": "Whisper of the Dross",
+    "rarity": "common",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{B}",
+    "set": "one",
+    "set_name": "Phyrexia: All Will Be One",
+    "is_basic_land": false
+  },
+  "Whispers of the Muse": {
+    "name": "Whispers of the Muse",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{U}",
+    "set": "tpr",
+    "set_name": "Tempest Remastered",
+    "is_basic_land": false
+  },
+  "Unknown Card": {
+    "name": "Unknown Card",
+    "rarity": "unknown",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Unknown",
+    "type_category": "Other",
+    "cmc": 0,
+    "mana_cost": "",
+    "set": "",
+    "set_name": "",
+    "is_basic_land": false
   }
 }
