@@ -54345,5 +54345,591 @@
     "set": "",
     "set_name": "",
     "is_basic_land": false
+  },
+  "Break the Spell": {
+    "name": "Break the Spell",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{W}",
+    "set": "woe",
+    "set_name": "Wilds of Eldraine",
+    "is_basic_land": false
+  },
+  "Highly Illogical": {
+    "name": "Highly Illogical",
+    "rarity": "uncommon",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Slagstone Refinery": {
+    "name": "Slagstone Refinery",
+    "rarity": "uncommon",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact",
+    "type_category": "Artifact",
+    "cmc": 4.0,
+    "mana_cost": "{4}",
+    "set": "bro",
+    "set_name": "The Brothers' War",
+    "is_basic_land": false
+  },
+  "Storm of Forms": {
+    "name": "Storm of Forms",
+    "rarity": "rare",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 4.0,
+    "mana_cost": "{3}{U}",
+    "set": "ncc",
+    "set_name": "New Capenna Commander",
+    "is_basic_land": false
+  },
+  "Tannuk, Steadfast Second": {
+    "name": "Tannuk, Steadfast Second",
+    "rarity": "mythic",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Legendary Creature — Kavu Pilot",
+    "type_category": "Creature",
+    "cmc": 4.0,
+    "mana_cost": "{2}{R}{R}",
+    "set": "eoe",
+    "set_name": "Edge of Eternities",
+    "is_basic_land": false
+  },
+  "The Needs of the Many": {
+    "name": "The Needs of the Many",
+    "rarity": "rare",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{W}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Tune Up": {
+    "name": "Tune Up",
+    "rarity": "uncommon",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 4.0,
+    "mana_cost": "{3}{W}",
+    "set": "dft",
+    "set_name": "Aetherdrift",
+    "is_basic_land": false
+  },
+  "Webstrike Elite": {
+    "name": "Webstrike Elite",
+    "rarity": "rare",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Insect Archer",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{G}{G}",
+    "set": "dft",
+    "set_name": "Aetherdrift",
+    "is_basic_land": false
+  },
+  "Absorbing Man": {
+    "name": "Absorbing Man",
+    "rarity": "rare",
+    "colors": [
+      "G",
+      "U"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Legendary Creature — Human Villain",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{1}{G}{U}",
+    "set": "msh",
+    "set_name": "Marvel Super Heroes",
+    "is_basic_land": false
+  },
+  "Agent of Treachery": {
+    "name": "Agent of Treachery",
+    "rarity": "rare",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Creature — Human Rogue",
+    "type_category": "Creature",
+    "cmc": 7.0,
+    "mana_cost": "{5}{U}{U}",
+    "set": "m20",
+    "set_name": "Core Set 2020",
+    "is_basic_land": false
+  },
+  "Amulet of Safekeeping": {
+    "name": "Amulet of Safekeeping",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact",
+    "type_category": "Artifact",
+    "cmc": 2.0,
+    "mana_cost": "{2}",
+    "set": "m19",
+    "set_name": "Core Set 2019",
+    "is_basic_land": false
+  },
+  "As Foretold": {
+    "name": "As Foretold",
+    "rarity": "mythic",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Enchantment",
+    "type_category": "Enchantment",
+    "cmc": 3.0,
+    "mana_cost": "{2}{U}",
+    "set": "2x2",
+    "set_name": "Double Masters 2022",
+    "is_basic_land": false
+  },
+  "Blightsteel Colossus": {
+    "name": "Blightsteel Colossus",
+    "rarity": "mythic",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact Creature — Phyrexian Golem",
+    "type_category": "Creature",
+    "cmc": 12.0,
+    "mana_cost": "{12}",
+    "set": "2xm",
+    "set_name": "Double Masters",
+    "is_basic_land": false
+  },
+  "Chained to the Rocks": {
+    "name": "Chained to the Rocks",
+    "rarity": "rare",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Enchantment — Aura",
+    "type_category": "Enchantment",
+    "cmc": 1.0,
+    "mana_cost": "{W}",
+    "set": "ths",
+    "set_name": "Theros",
+    "is_basic_land": false
+  },
+  "Dragonlord Kolaghan": {
+    "name": "Dragonlord Kolaghan",
+    "rarity": "mythic",
+    "colors": [
+      "B",
+      "R"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Legendary Creature — Elder Dragon",
+    "type_category": "Creature",
+    "cmc": 6.0,
+    "mana_cost": "{4}{B}{R}",
+    "set": "dtk",
+    "set_name": "Dragons of Tarkir",
+    "is_basic_land": false
+  },
+  "Elderscale Wurm": {
+    "name": "Elderscale Wurm",
+    "rarity": "mythic",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Wurm",
+    "type_category": "Creature",
+    "cmc": 7.0,
+    "mana_cost": "{4}{G}{G}{G}",
+    "set": "m13",
+    "set_name": "Magic 2013",
+    "is_basic_land": false
+  },
+  "Elven Raft-Steerer": {
+    "name": "Elven Raft-Steerer",
+    "rarity": "uncommon",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Creature — Elf Pilot",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{U}",
+    "set": "hob",
+    "set_name": "The Hobbit",
+    "is_basic_land": false
+  },
+  "Famished Worldsire": {
+    "name": "Famished Worldsire",
+    "rarity": "mythic",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Leviathan",
+    "type_category": "Creature",
+    "cmc": 8.0,
+    "mana_cost": "{5}{G}{G}{G}",
+    "set": "eoe",
+    "set_name": "Edge of Eternities",
+    "is_basic_land": false
+  },
+  "Glimpse of Tomorrow": {
+    "name": "Glimpse of Tomorrow",
+    "rarity": "rare",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "mh2",
+    "set_name": "Modern Horizons 2",
+    "is_basic_land": false
+  },
+  "Kalitas, Traitor of Ghet": {
+    "name": "Kalitas, Traitor of Ghet",
+    "rarity": "mythic",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Legendary Creature — Vampire Warrior",
+    "type_category": "Creature",
+    "cmc": 4.0,
+    "mana_cost": "{2}{B}{B}",
+    "set": "ogw",
+    "set_name": "Oath of the Gatewatch",
+    "is_basic_land": false
+  },
+  "Knight of the Reliquary": {
+    "name": "Knight of the Reliquary",
+    "rarity": "rare",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Creature — Human Knight",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{1}{G}{W}",
+    "set": "ima",
+    "set_name": "Iconic Masters",
+    "is_basic_land": false
+  },
+  "Spectral Denial": {
+    "name": "Spectral Denial",
+    "rarity": "uncommon",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{X}{U}",
+    "set": "tdm",
+    "set_name": "Tarkir: Dragonstorm",
+    "is_basic_land": false
+  },
+  "Vindictive Triumph": {
+    "name": "Vindictive Triumph",
+    "rarity": "rare",
+    "colors": [
+      "B",
+      "W"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 3.0,
+    "mana_cost": "{W}{B}{B}",
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "is_basic_land": false
+  },
+  "Violent Impact": {
+    "name": "Violent Impact",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 4.0,
+    "mana_cost": "{3}{R}",
+    "set": "akh",
+    "set_name": "Amonkhet",
+    "is_basic_land": false
+  },
+  "Asgardian Citadel": {
+    "name": "Asgardian Citadel",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "msh",
+    "set_name": "Marvel Super Heroes",
+    "is_basic_land": false
+  },
+  "Bajor": {
+    "name": "Bajor",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land — Planet",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Bakersbane Duo": {
+    "name": "Bakersbane Duo",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Squirrel Raccoon",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{G}",
+    "set": "blb",
+    "set_name": "Bloomburrow",
+    "is_basic_land": false
+  },
+  "Blossoming Sands": {
+    "name": "Blossoming Sands",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "tdm",
+    "set_name": "Tarkir: Dragonstorm",
+    "is_basic_land": false
+  },
+  "Cabaretti Courtyard": {
+    "name": "Cabaretti Courtyard",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "eoc",
+    "set_name": "Edge of Eternities Commander",
+    "is_basic_land": false
+  },
+  "Cloistered Telepath": {
+    "name": "Cloistered Telepath",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Creature — Talosian Advisor",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Combat Courier": {
+    "name": "Combat Courier",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact Creature — Construct",
+    "type_category": "Creature",
+    "cmc": 1.0,
+    "mana_cost": "{1}",
+    "set": "bro",
+    "set_name": "The Brothers' War",
+    "is_basic_land": false
+  },
+  "Law-Rune Enforcer": {
+    "name": "Law-Rune Enforcer",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Human Soldier",
+    "type_category": "Creature",
+    "cmc": 1.0,
+    "mana_cost": "{W}",
+    "set": "clu",
+    "set_name": "Ravnica: Clue Edition",
+    "is_basic_land": false
+  },
+  "Leave No Trace": {
+    "name": "Leave No Trace",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{W}",
+    "set": "rav",
+    "set_name": "Ravnica: City of Guilds",
+    "is_basic_land": false
+  },
+  "Peppersmoke": {
+    "name": "Peppersmoke",
+    "rarity": "common",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Kindred Instant — Faerie",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{B}",
+    "set": "mma",
+    "set_name": "Modern Masters",
+    "is_basic_land": false
+  },
+  "Phyresis": {
+    "name": "Phyresis",
+    "rarity": "common",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Enchantment — Aura",
+    "type_category": "Enchantment",
+    "cmc": 2.0,
+    "mana_cost": "{1}{B}",
+    "set": "mbs",
+    "set_name": "Mirrodin Besieged",
+    "is_basic_land": false
+  },
+  "Racers' Ring": {
+    "name": "Racers' Ring",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "snc",
+    "set_name": "Streets of New Capenna",
+    "is_basic_land": false
+  },
+  "Settle Beyond Reality": {
+    "name": "Settle Beyond Reality",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 5.0,
+    "mana_cost": "{4}{W}",
+    "set": "2x2",
+    "set_name": "Double Masters 2022",
+    "is_basic_land": false
+  },
+  "Spell Stutter": {
+    "name": "Spell Stutter",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "woe",
+    "set_name": "Wilds of Eldraine",
+    "is_basic_land": false
+  },
+  "Thunderhead Gunner": {
+    "name": "Thunderhead Gunner",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Creature — Shark Pirate",
+    "type_category": "Creature",
+    "cmc": 5.0,
+    "mana_cost": "{4}{R}",
+    "set": "dft",
+    "set_name": "Aetherdrift",
+    "is_basic_land": false
+  },
+  "Trusty Packbeast": {
+    "name": "Trusty Packbeast",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Beast",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{W}",
+    "set": "cmr",
+    "set_name": "Commander Legends",
+    "is_basic_land": false
   }
 }
