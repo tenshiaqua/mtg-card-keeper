@@ -55983,5 +55983,630 @@
     "set": "tla",
     "set_name": "Avatar: The Last Airbender",
     "is_basic_land": false
+  },
+  "Applied Geometry": {
+    "name": "Applied Geometry",
+    "rarity": "rare",
+    "colors": [
+      "G",
+      "U"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 4.0,
+    "mana_cost": "{2}{G}{U}",
+    "set": "sos",
+    "set_name": "Secrets of Strixhaven",
+    "is_basic_land": false
+  },
+  "Bulwark Ox": {
+    "name": "Bulwark Ox",
+    "rarity": "rare",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Ox Mount",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{W}",
+    "set": "dft",
+    "set_name": "Aetherdrift",
+    "is_basic_land": false
+  },
+  "Dominion Saboteur": {
+    "name": "Dominion Saboteur",
+    "rarity": "uncommon",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Creature — Shapeshifter",
+    "type_category": "Creature",
+    "cmc": 5.0,
+    "mana_cost": "{4}{U}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Relm's Sketching": {
+    "name": "Relm's Sketching",
+    "rarity": "uncommon",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 4.0,
+    "mana_cost": "{2}{U}{U}",
+    "set": "fin",
+    "set_name": "Final Fantasy",
+    "is_basic_land": false
+  },
+  "Temple of Abandon": {
+    "name": "Temple of Abandon",
+    "rarity": "rare",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "tdc",
+    "set_name": "Tarkir: Dragonstorm Commander",
+    "is_basic_land": false
+  },
+  "The Wrath of Khan": {
+    "name": "The Wrath of Khan",
+    "rarity": "rare",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Enchantment — Saga",
+    "type_category": "Enchantment",
+    "cmc": 3.0,
+    "mana_cost": "{2}{R}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "U.S.S. Discovery, at Black Alert": {
+    "name": "U.S.S. Discovery, at Black Alert",
+    "rarity": "rare",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Legendary Artifact — Spacecraft",
+    "type_category": "Artifact",
+    "cmc": 5.0,
+    "mana_cost": "{3}{G}{G}",
+    "set": "trk",
+    "set_name": "Star Trek",
+    "is_basic_land": false
+  },
+  "Waxen Shapethief": {
+    "name": "Waxen Shapethief",
+    "rarity": "rare",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Creature — Shapeshifter",
+    "type_category": "Creature",
+    "cmc": 4.0,
+    "mana_cost": "{3}{U}",
+    "set": "dft",
+    "set_name": "Aetherdrift",
+    "is_basic_land": false
+  },
+  "Moldering Gym // Weight Room": {
+    "name": "Moldering Gym // Weight Room",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Enchantment — Room // Enchantment — Room",
+    "type_category": "Enchantment",
+    "cmc": 9.0,
+    "mana_cost": "{2}{G} // {5}{G}",
+    "set": "dsk",
+    "set_name": "Duskmourn: House of Horror",
+    "is_basic_land": false
+  },
+  "Moldering Gym / Weight Room": {
+    "name": "Moldering Gym // Weight Room",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Enchantment — Room // Enchantment — Room",
+    "type_category": "Enchantment",
+    "cmc": 9.0,
+    "mana_cost": "{2}{G} // {5}{G}",
+    "set": "dsk",
+    "set_name": "Duskmourn: House of Horror",
+    "is_basic_land": false
+  },
+  "Breaker of Creation": {
+    "name": "Breaker of Creation",
+    "rarity": "uncommon",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Creature — Eldrazi",
+    "type_category": "Creature",
+    "cmc": 8.0,
+    "mana_cost": "{6}{C}{C}",
+    "set": "mh3",
+    "set_name": "Modern Horizons 3",
+    "is_basic_land": false
+  },
+  "Destructive Revelry": {
+    "name": "Destructive Revelry",
+    "rarity": "uncommon",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{R}{G}",
+    "set": "ths",
+    "set_name": "Theros",
+    "is_basic_land": false
+  },
+  "Fracture": {
+    "name": "Fracture",
+    "rarity": "uncommon",
+    "colors": [
+      "B",
+      "W"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{W}{B}",
+    "set": "soc",
+    "set_name": "Secrets of Strixhaven Commander",
+    "is_basic_land": false
+  },
+  "Liliana, the Last Hope": {
+    "name": "Liliana, the Last Hope",
+    "rarity": "mythic",
+    "colors": [
+      "B"
+    ],
+    "color_category": "B",
+    "type_line": "Legendary Planeswalker — Liliana",
+    "type_category": "Planeswalker",
+    "cmc": 3.0,
+    "mana_cost": "{1}{B}{B}",
+    "set": "2x2",
+    "set_name": "Double Masters 2022",
+    "is_basic_land": false
+  },
+  "Temporal Trespass": {
+    "name": "Temporal Trespass",
+    "rarity": "mythic",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 11.0,
+    "mana_cost": "{8}{U}{U}{U}",
+    "set": "frf",
+    "set_name": "Fate Reforged",
+    "is_basic_land": false
+  },
+  "The Thing, Ben Grimm": {
+    "name": "The Thing, Ben Grimm",
+    "rarity": "uncommon",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Legendary Creature — Human Hero",
+    "type_category": "Creature",
+    "cmc": 6.0,
+    "mana_cost": "{5}{G}",
+    "set": "msh",
+    "set_name": "Marvel Super Heroes",
+    "is_basic_land": false
+  },
+  "Tireless Provisioner": {
+    "name": "Tireless Provisioner",
+    "rarity": "uncommon",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Elf Scout",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{G}",
+    "set": "j25",
+    "set_name": "Foundations Jumpstart",
+    "is_basic_land": false
+  },
+  "Blightning": {
+    "name": "Blightning",
+    "rarity": "uncommon",
+    "colors": [
+      "B",
+      "R"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 3.0,
+    "mana_cost": "{1}{B}{R}",
+    "set": "a25",
+    "set_name": "Masters 25",
+    "is_basic_land": false
+  },
+  "Castigate": {
+    "name": "Castigate",
+    "rarity": "common",
+    "colors": [
+      "B",
+      "W"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 2.0,
+    "mana_cost": "{W}{B}",
+    "set": "gpt",
+    "set_name": "Guildpact",
+    "is_basic_land": false
+  },
+  "Celestial Unicorn": {
+    "name": "Celestial Unicorn",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Unicorn",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{2}{W}",
+    "set": "j25",
+    "set_name": "Foundations Jumpstart",
+    "is_basic_land": false
+  },
+  "Cliffhaven Kitesail": {
+    "name": "Cliffhaven Kitesail",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact — Equipment",
+    "type_category": "Artifact",
+    "cmc": 1.0,
+    "mana_cost": "{1}",
+    "set": "j25",
+    "set_name": "Foundations Jumpstart",
+    "is_basic_land": false
+  },
+  "Dawn's Reflection": {
+    "name": "Dawn's Reflection",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Enchantment — Aura",
+    "type_category": "Enchantment",
+    "cmc": 4.0,
+    "mana_cost": "{3}{G}",
+    "set": "c18",
+    "set_name": "Commander 2018",
+    "is_basic_land": false
+  },
+  "Death Spark": {
+    "name": "Death Spark",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{R}",
+    "set": "me2",
+    "set_name": "Masters Edition II",
+    "is_basic_land": false
+  },
+  "Dreg Mangler": {
+    "name": "Dreg Mangler",
+    "rarity": "common",
+    "colors": [
+      "B",
+      "G"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Creature — Plant Zombie",
+    "type_category": "Creature",
+    "cmc": 3.0,
+    "mana_cost": "{1}{B}{G}",
+    "set": "2x2",
+    "set_name": "Double Masters 2022",
+    "is_basic_land": false
+  },
+  "Embolden": {
+    "name": "Embolden",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 3.0,
+    "mana_cost": "{2}{W}",
+    "set": "ody",
+    "set_name": "Odyssey",
+    "is_basic_land": false
+  },
+  "Gather the Townsfolk": {
+    "name": "Gather the Townsfolk",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Sorcery",
+    "type_category": "Sorcery",
+    "cmc": 2.0,
+    "mana_cost": "{1}{W}",
+    "set": "inr",
+    "set_name": "Innistrad Remastered",
+    "is_basic_land": false
+  },
+  "Heart Sliver": {
+    "name": "Heart Sliver",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Creature — Sliver",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{R}",
+    "set": "tmp",
+    "set_name": "Tempest",
+    "is_basic_land": false
+  },
+  "Library of Leng": {
+    "name": "Library of Leng",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Artifact",
+    "type_category": "Artifact",
+    "cmc": 1.0,
+    "mana_cost": "{1}",
+    "set": "me4",
+    "set_name": "Masters Edition IV",
+    "is_basic_land": false
+  },
+  "Loxodon Restorer": {
+    "name": "Loxodon Restorer",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Elephant Cleric",
+    "type_category": "Creature",
+    "cmc": 6.0,
+    "mana_cost": "{4}{W}{W}",
+    "set": "grn",
+    "set_name": "Guilds of Ravnica",
+    "is_basic_land": false
+  },
+  "Lymph Sliver": {
+    "name": "Lymph Sliver",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Sliver",
+    "type_category": "Creature",
+    "cmc": 5.0,
+    "mana_cost": "{4}{W}",
+    "set": "tsr",
+    "set_name": "Time Spiral Remastered",
+    "is_basic_land": false
+  },
+  "Petals of Insight": {
+    "name": "Petals of Insight",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Sorcery — Arcane",
+    "type_category": "Sorcery",
+    "cmc": 5.0,
+    "mana_cost": "{4}{U}",
+    "set": "mma",
+    "set_name": "Modern Masters",
+    "is_basic_land": false
+  },
+  "Pollenbright Druid": {
+    "name": "Pollenbright Druid",
+    "rarity": "common",
+    "colors": [
+      "G"
+    ],
+    "color_category": "G",
+    "type_line": "Creature — Elf Druid",
+    "type_category": "Creature",
+    "cmc": 2.0,
+    "mana_cost": "{1}{G}",
+    "set": "cmm",
+    "set_name": "Commander Masters",
+    "is_basic_land": false
+  },
+  "Psychic Puppetry": {
+    "name": "Psychic Puppetry",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Instant — Arcane",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{1}{U}",
+    "set": "chk",
+    "set_name": "Champions of Kamigawa",
+    "is_basic_land": false
+  },
+  "Rugged Highlands": {
+    "name": "Rugged Highlands",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "tdm",
+    "set_name": "Tarkir: Dragonstorm",
+    "is_basic_land": false
+  },
+  "Savage Mansion": {
+    "name": "Savage Mansion",
+    "rarity": "common",
+    "colors": [],
+    "color_category": "Colorless",
+    "type_line": "Land",
+    "type_category": "Land",
+    "cmc": 0.0,
+    "mana_cost": "",
+    "set": "spm",
+    "set_name": "Marvel's Spider-Man",
+    "is_basic_land": false
+  },
+  "Scourge Devil": {
+    "name": "Scourge Devil",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Creature — Devil",
+    "type_category": "Creature",
+    "cmc": 5.0,
+    "mana_cost": "{4}{R}",
+    "set": "mm3",
+    "set_name": "Modern Masters 2017",
+    "is_basic_land": false
+  },
+  "Sigil of Sleep": {
+    "name": "Sigil of Sleep",
+    "rarity": "common",
+    "colors": [
+      "U"
+    ],
+    "color_category": "U",
+    "type_line": "Enchantment — Aura",
+    "type_category": "Enchantment",
+    "cmc": 1.0,
+    "mana_cost": "{U}",
+    "set": "ddi",
+    "set_name": "Duel Decks: Venser vs. Koth",
+    "is_basic_land": false
+  },
+  "Snubhorn Sentry": {
+    "name": "Snubhorn Sentry",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Creature — Dinosaur",
+    "type_category": "Creature",
+    "cmc": 1.0,
+    "mana_cost": "{W}",
+    "set": "rix",
+    "set_name": "Rivals of Ixalan",
+    "is_basic_land": false
+  },
+  "Sundering Growth": {
+    "name": "Sundering Growth",
+    "rarity": "common",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "color_category": "Multicolor",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 2.0,
+    "mana_cost": "{G/W}{G/W}",
+    "set": "c19",
+    "set_name": "Commander 2019",
+    "is_basic_land": false
+  },
+  "Turf Wound": {
+    "name": "Turf Wound",
+    "rarity": "common",
+    "colors": [
+      "R"
+    ],
+    "color_category": "R",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 3.0,
+    "mana_cost": "{2}{R}",
+    "set": "inv",
+    "set_name": "Invasion",
+    "is_basic_land": false
+  },
+  "Wall Off": {
+    "name": "Wall Off",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 4.0,
+    "mana_cost": "{3}{W}",
+    "set": "msc",
+    "set_name": "Marvel Super Heroes Commander",
+    "is_basic_land": false
+  },
+  "You're Not Alone": {
+    "name": "You're Not Alone",
+    "rarity": "common",
+    "colors": [
+      "W"
+    ],
+    "color_category": "W",
+    "type_line": "Instant",
+    "type_category": "Instant",
+    "cmc": 1.0,
+    "mana_cost": "{W}",
+    "set": "fin",
+    "set_name": "Final Fantasy",
+    "is_basic_land": false
   }
 }
